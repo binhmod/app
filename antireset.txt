@@ -1,0 +1,8 @@
+strContent = Fix Reset thành công!
+hasCancelBtn = true
+onConfirm = nil
+onCancel = nil
+confirmStr = OK
+cancelStr = OK
+titleStr = binhmod
+isShowCloseBtn = true
